@@ -50,8 +50,7 @@ Based on tern_for_vim and deoplete-jedi
 
 ####[deoplete-typescript](https://github.com/mhartington/deoplete-typescript)
 
-This is the deoplete source for typescript via [tsuquyomi](https://github.com/Quramy/tsuquyomi)
-
+This is the deoplete source for typescript via tsserver
 ## Python
 
 ####[deoplete-jedi](https://github.com/zchee/deoplete-jedi)
