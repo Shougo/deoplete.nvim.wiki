@@ -51,6 +51,13 @@ Based on tern_for_vim and deoplete-jedi
 ####[deoplete-typescript](https://github.com/mhartington/deoplete-typescript)
 
 This is the deoplete source for typescript via tsserver
+
+## PHP
+
+####[deoplete-padawan](https://github.com/pbogut/deoplete-padawan)
+
+PHP completion using padawan.php.
+
 ## Python
 
 ####[deoplete-jedi](https://github.com/zchee/deoplete-jedi)
