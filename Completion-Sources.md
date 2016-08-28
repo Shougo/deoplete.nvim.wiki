@@ -56,7 +56,7 @@ This is the deoplete source for typescript via tsserver
 
 ####[deoplete-padawan](https://github.com/pbogut/deoplete-padawan)
 
-PHP completion using padawan.php.
+Asynchronous PHP completion using padawan.php.
 
 ## Python
 
