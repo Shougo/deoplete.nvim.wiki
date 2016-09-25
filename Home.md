@@ -1,3 +1,3 @@
 Welcome to the deoplete.nvim wiki!
 
-Does it support C++?
+See [[here|Completion Sources]] for a list of completion sources.
