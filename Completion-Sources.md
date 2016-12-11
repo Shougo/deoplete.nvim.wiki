@@ -29,11 +29,9 @@ Provides async clojure completion through [deoplete.nvim][] and
 
 Adds auto-complete support for the `D` programming language to Vim
 
-## Erlang
+## Elixir
 
-####[elixir.nvim](https://github.com/archSeer/elixir.nvim)
-
-This plugin is a repackage of awetzel's excelent vim-elixir fork (https://github.com/awetzel/vim-elixir/tree/nvim-rplugin).
+####[alchemist.vim](https://github.com/slashmili/alchemist.vim)
 
 ## Go
 
