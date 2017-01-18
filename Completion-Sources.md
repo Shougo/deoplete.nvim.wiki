@@ -52,6 +52,10 @@ This is the deoplete source for typescript via tsserver
 
 ## PHP
 
+####[phpcd.vim](https://github.com/php-vim/phpcd.vim)
+
+phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.
+
 ####[deoplete-padawan](https://github.com/pbogut/deoplete-padawan)
 
 Asynchronous PHP completion using padawan.php.
