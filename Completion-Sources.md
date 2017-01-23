@@ -66,6 +66,12 @@ Asynchronous PHP completion using padawan.php.
 
 Python completion using Jedi.
 
+## Rust
+
+####[deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)
+
+Rust completion for Neovim (Deoplete) via Racer.
+
 ## Swift
 
 ####[deoplete-swift](https://github.com/landaire/deoplete-swift)
