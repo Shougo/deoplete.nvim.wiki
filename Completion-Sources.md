@@ -50,6 +50,12 @@ Based on tern_for_vim and deoplete-jedi
 
 This is the deoplete source for typescript via tsserver
 
+##LaTeX
+
+####[deoplete-latex](https://github.com/poppyschmo/deoplete-latex)
+
+An experimental deoplete source for LaTeX completion.
+
 ## PHP
 
 ####[phpcd.vim](https://github.com/php-vim/phpcd.vim)
