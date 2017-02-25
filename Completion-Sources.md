@@ -33,6 +33,10 @@ Adds auto-complete support for the `D` programming language to Vim
 
 ####[alchemist.vim](https://github.com/slashmili/alchemist.vim)
 
+## Elm
+
+####[deoplete-elm](https://github.com/pbogut/deoplete-elm)
+
 ## Go
 
 ####[deoplete-go](https://github.com/zchee/deoplete-go)
