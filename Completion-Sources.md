@@ -37,6 +37,10 @@ Adds auto-complete support for the `D` programming language to Vim
 
 ####[deoplete-elm](https://github.com/pbogut/deoplete-elm)
 
+## F#(FSharp)
+
+#### [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)
+
 ## Go
 
 ####[deoplete-go](https://github.com/zchee/deoplete-go)
