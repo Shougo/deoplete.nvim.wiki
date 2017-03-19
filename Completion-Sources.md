@@ -54,6 +54,10 @@ Based on tern_for_vim and deoplete-jedi
 
 This is the deoplete source for typescript via tsserver
 
+####[autocomplete-flow](https://github.com/wokalski/autocomplete-flow)
+
+source for javascript via [flow](https://flowtype.org)
+
 ##LaTeX
 
 ####[deoplete-latex](https://github.com/poppyschmo/deoplete-latex)
