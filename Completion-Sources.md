@@ -119,3 +119,7 @@ Provides completions for zsh
 #### [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)
 
 Issue and title completions in commit messages
+
+#### [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim)
+
+Integration with various language servers.
