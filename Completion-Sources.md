@@ -7,119 +7,34 @@ completions via `omnifunc`.  The plugins listed below are specifically made for
 If you are a source author, please update this list with a link to your repo
 and short description of your plugin.
 
-## Clang
+# Languages
 
-#### [deoplete-clang](https://github.com/zchee/deoplete-clang)
+| Languages  | Name/Link                                                                  | Description                                                                                                      |
+| ---        | ---                                                                        | ---                                                                                                              |
+|            | [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim) | Integration with various language servers.                                                                       |
+| Clang      | [deoplete-clang](https://github.com/zchee/deoplete-clang)                  | Asynchronous C/C++/Objective-C/Objective-C++ completion for Neovim.                                              |
+| Clojure    | [async-clj-omni](https://github.com/SevereOverfl0w/async-clj-omni)         | Provides async clojure completion through [nrepl-python-client](https://github.com/cemerick/nrepl-python-client) |
+| D          | [deoplete-d](https://github.com/landaire/deoplete-d)                       | Adds auto-complete support for the `D` programming language to Vim                                               |
+| Elixir     | [alchemist.vim](https://github.com/slashmili/alchemist.vim)                |                                                                                                                  |
+| Elm        | [deoplete-elm](https://github.com/pbogut/deoplete-elm)                     |                                                                                                                  |
+| F          | [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)          | Provides Intellisense completions for FSharp                                                                     |
+| Go         | [deoplete-go](https://github.com/zchee/deoplete-go)                        | Asynchronous Go completion for Neovim.                                                                           |
+| Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                           |
+| Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                          |
+| Javascript | [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)  | This is the deoplete source for typescript via tsserver                                                          |
+| LaTeX      | [deoplete-latex](https://github.com/poppyschmo/deoplete-latex)             | An experimental deoplete source for LaTeX completion.                                                            |
+| PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                   |
+| PHP        | [phpcd.vim](https://github.com/php-vim/phpcd.vim)                          | phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.        |
+| Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
+| Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                 |
+| Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
+| VimL       | [neco-syntax](https://github.com/Shougo/neco-syntax)                       | Provides completions for Vim syntax groups                                                                       |
+| VimL       | [neco-vim](https://github.com/Shougo/neco-vim)                             | Provides completions for Vim commands                                                                            |
+| Zsh        | [deoplete-zsh](https://github.com/zchee/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
 
-Asynchronous C/C++/Objective-C/Objective-C++ completion for Neovim.
+# Misc
 
-## Clojure
+| Name/Link                                                                  | Description                                    |
+| ---                                                                        | ---                                            |
+| [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)       | Issue and title completions in commit messages |
 
-#### [async-clj-omni](https://github.com/SevereOverfl0w/async-clj-omni)
-
-Provides async clojure completion through [deoplete.nvim][] and
-[nrepl-python-client][].
-
-[deoplete.nvim]: https://github.com/Shougo/deoplete.nvim
-[nrepl-python-client]: https://github.com/cemerick/nrepl-python-client
-
-## D
-
-#### [deoplete-d](https://github.com/landaire/deoplete-d)
-
-Adds auto-complete support for the `D` programming language to Vim
-
-## Elixir
-
-#### [alchemist.vim](https://github.com/slashmili/alchemist.vim)
-
-## Elm
-
-#### [deoplete-elm](https://github.com/pbogut/deoplete-elm)
-
-## F# ( FSharp )
-
-#### [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)
-
-Provides Intellisense completions for FSharp 
-
-## Go
-
-#### [deoplete-go](https://github.com/zchee/deoplete-go)
-
-Asynchronous Go completion for Neovim.
-
-## Javascript
-
-#### [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)
-
-deoplete.nvim source for javascript.
-Based on tern_for_vim and deoplete-jedi
-
-#### [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)
-
-This is the deoplete source for typescript via tsserver
-
-#### [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)
-
-source for javascript via [flow](https://flowtype.org)
-
-## LaTeX
-
-#### [deoplete-latex](https://github.com/poppyschmo/deoplete-latex)
-
-An experimental deoplete source for LaTeX completion.
-
-## PHP
-
-#### [phpcd.vim](https://github.com/php-vim/phpcd.vim)
-
-phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.
-
-#### [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)
-
-Asynchronous PHP completion using padawan.php.
-
-## Python
-
-#### [deoplete-jedi](https://github.com/zchee/deoplete-jedi)
-
-Python completion using Jedi.
-
-## Rust
-
-#### [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)
-
-Rust completion for Neovim (Deoplete) via Racer.
-
-## Swift
-
-#### [deoplete-swift](https://github.com/landaire/deoplete-swift)
-
-Adds auto-complete support for the Swift programming language to Vim
-
-## VimL
-
-#### [neco-vim](https://github.com/Shougo/neco-vim)
-
-Provides completions for Vim commands
-
-#### [neco-syntax](https://github.com/Shougo/neco-syntax)
-
-Provides completions for Vim syntax groups
-
-## Zsh
-
-#### [deoplete-zsh](https://github.com/zchee/deoplete-zsh)
-
-Provides completions for zsh
-
-## Misc
-
-#### [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)
-
-Issue and title completions in commit messages
-
-#### [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim)
-
-Integration with various language servers.
