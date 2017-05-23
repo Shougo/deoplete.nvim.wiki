@@ -38,4 +38,5 @@ and short description of your plugin.
 | ---                                                                        | ---                                            |
 | [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)       | Issue and title completions in commit messages |
 | [tmux-complete](https://github.com/wellle/tmux-complete.vim) | Completion of words in adjacent tmux panes |
+| [webcomplete](https://github.com/thalesmello/webcomplete.vim) | Completion of words from the currently open web page in your browser |
 
