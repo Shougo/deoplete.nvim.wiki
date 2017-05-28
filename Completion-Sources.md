@@ -11,6 +11,7 @@ and short description of your plugin.
 
 | Languages  | Name/Link                                                                  | Description                                                                                                      |
 | ---        | ---                                                                        | ---                                                                                                              |
+| Many       | [neco-syntax](https://github.com/Shougo/neco-syntax)                       | Provides completions using keywords from the language's syntax highlight file (e.g. 'article' will be completed in html https://github.com/vim/vim/blob/master/runtime/syntax/html.vim)                                                           |
 |            | [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim) | Integration with various language servers.                                                                       |
 | Clang      | [deoplete-clang](https://github.com/zchee/deoplete-clang)                  | Asynchronous C/C++/Objective-C/Objective-C++ completion for Neovim.                                              |
 | Clojure    | [async-clj-omni](https://github.com/SevereOverfl0w/async-clj-omni)         | Provides async clojure completion through [nrepl-python-client](https://github.com/cemerick/nrepl-python-client) |
@@ -28,7 +29,6 @@ and short description of your plugin.
 | Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
 | Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                 |
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
-| *       | [neco-syntax](https://github.com/Shougo/neco-syntax)                       | Provides completions using keywords from the language's syntax highlight file (e.g. 'article' will be completed in html https://github.com/vim/vim/blob/master/runtime/syntax/html.vim)                                                           |
 | VimL       | [neco-vim](https://github.com/Shougo/neco-vim)                             | Provides completions for Vim commands                                                                            |
 | Zsh        | [deoplete-zsh](https://github.com/zchee/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
 
