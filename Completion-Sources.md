@@ -18,7 +18,7 @@ and short description of your plugin.
 | D          | [deoplete-d](https://github.com/landaire/deoplete-d)                       | Adds auto-complete support for the `D` programming language to Vim                                               |
 | Elixir     | [alchemist.vim](https://github.com/slashmili/alchemist.vim)                |                                                                                                                  |
 | Elm        | [deoplete-elm](https://github.com/pbogut/deoplete-elm)                     |                                                                                                                  |
-| F          | [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)          | Provides Intellisense completions for FSharp                                                                     |
+| F#         | [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)          | Provides Intellisense completions for FSharp                                                                     |
 | Go         | [deoplete-go](https://github.com/zchee/deoplete-go)                        | Asynchronous Go completion for Neovim.                                                                           |
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                           |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                          |
