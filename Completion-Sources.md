@@ -20,6 +20,7 @@ and short description of your plugin.
 | Elm        | [deoplete-elm](https://github.com/pbogut/deoplete-elm)                     |                                                                                                                  |
 | F#         | [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)          | Provides Intellisense completions for FSharp                                                                     |
 | Go         | [deoplete-go](https://github.com/zchee/deoplete-go)                        | Asynchronous Go completion for Neovim.                                                                           |
+| Haskell         | [neco-ghc](https://github.com/eagletmt/neco-ghc)          | A completion plugin for Haskell, using ghc-mod
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                           |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                          |
 | Javascript | [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)  | This is the deoplete source for typescript via tsserver                                                          |
