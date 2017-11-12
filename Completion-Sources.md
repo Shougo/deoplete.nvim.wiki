@@ -39,5 +39,6 @@ and short description of your plugin.
 | [deoplete-abook](https://github.com/fszymanski/deoplete-abook) | Completion of email addresses in Mutt using abook contacts stored in a plain text database |
 | [deoplete-emoji](https://github.com/fszymanski/deoplete-emoji) | Completion of emoji codes |
 | [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)       | Issue and title completions in commit messages |
+| [deoplete-minisnip](https://github.com/joereynolds/deoplete-minisnip) | Completion for snippets made with vim-minisnip |
 | [tmux-complete](https://github.com/wellle/tmux-complete.vim) | Completion of words in adjacent tmux panes |
 | [webcomplete](https://github.com/thalesmello/webcomplete.vim) | Completion of words from the currently open web page in your browser |
