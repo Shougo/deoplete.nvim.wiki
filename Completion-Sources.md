@@ -29,6 +29,7 @@ and short description of your plugin.
 | PHP        | [phpcd.vim](https://github.com/php-vim/phpcd.vim)                          | phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.        |
 | Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
 | Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                 |
+| Ruby       | [deoplete-rct](https://github.com/Shougo/deoplete-rct)                                                           | Ruby Completion for deoplete using rcodetools
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
 | VimL       | [neco-vim](https://github.com/Shougo/neco-vim)                             | Provides completions for Vim commands                                                                            |
 | Zsh        | [deoplete-zsh](https://github.com/zchee/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
