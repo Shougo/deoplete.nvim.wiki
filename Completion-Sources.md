@@ -7,7 +7,7 @@ completions via `omnifunc`.  The plugins listed below are specifically made for
 If you are a source author, please update this list with a link to your repo
 and short description of your plugin.
 
-See also [vim helpfile](https://github.com/Shougo/deoplete.nvim/search?utf8=%E2%9C%93&q=%22EXTERNAL+SOURCES%22&type=)
+See also [vim helpfile](https://github.com/Shougo/deoplete.nvim/search?l=Text&q=%22EXTERNAL+SOURCES%22&type=&utf8=%E2%9C%93)
 for complete list of sources 
 
 # Languages
