@@ -1,4 +1,6 @@
 # Sources
+ See also https://github.com/Shougo/deoplete.nvim/blob/d475c16977ba046b4ee1fe7715a1af1af884af5b/doc/deoplete.txt#L1085
+for complete list of sources 
 
 `deoplete.nvim` will display completions for existing plugins that provide
 completions via `omnifunc`.  The plugins listed below are specifically made for
