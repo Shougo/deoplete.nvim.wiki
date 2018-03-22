@@ -46,3 +46,4 @@ for complete list of sources
 | [deoplete-minisnip](https://github.com/joereynolds/deoplete-minisnip) | Completion for snippets made with vim-minisnip |
 | [tmux-complete](https://github.com/wellle/tmux-complete.vim) | Completion of words in adjacent tmux panes |
 | [webcomplete](https://github.com/thalesmello/webcomplete.vim) | Completion of words from the currently open web page in your browser |
+| [deoplete-biblatex](https://github.com/lionawurscht/deoplete-biblatex) | Completion of ids from biblatex files |
