@@ -28,6 +28,7 @@ for complete list of sources
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                           |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                          |
 | Javascript | [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
+| OCaml      | [deoplete-ocaml](https://github.com/copy/deoplete-ocaml)                   | Asynchronous OCaml completion using [Merlin](https://github.com/ocaml/merlin).
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                   |
 | PHP        | [phpcd.vim](https://github.com/php-vim/phpcd.vim)                          | phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.        |
 | Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
