@@ -31,6 +31,7 @@ for complete list of sources
 | OCaml      | [deoplete-ocaml](https://github.com/copy/deoplete-ocaml)                   | Asynchronous OCaml completion using [Merlin](https://github.com/ocaml/merlin).
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                   |
 | PHP        | [phpcd.vim](https://github.com/php-vim/phpcd.vim)                          | phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.        |
+| PHP        | [deoplete-phpactor](https://github.com/kristijanhusak/deoplete-phpactor)                          | Asynchronous PHP completion using [phpactor](https://github.com/phpactor/phpactor)        |
 | Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
 | Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                 |
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
