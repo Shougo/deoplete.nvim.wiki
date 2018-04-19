@@ -27,7 +27,6 @@ for complete list of sources
 | Haskell         | [neco-ghc](https://github.com/eagletmt/neco-ghc)          | A completion plugin for Haskell, using ghc-mod
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                           |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                          |
-| Javascript | [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
 | OCaml      | [deoplete-ocaml](https://github.com/copy/deoplete-ocaml)                   | Asynchronous OCaml completion using [Merlin](https://github.com/ocaml/merlin).
 | PHP        | [deoplete-phpactor](https://github.com/kristijanhusak/deoplete-phpactor)                          | Asynchronous PHP completion using [phpactor](https://github.com/phpactor/phpactor).        |
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                   |
@@ -35,6 +34,7 @@ for complete list of sources
 | Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
 | Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                 |
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
+| Typescript | [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
 | VimL       | [neco-vim](https://github.com/Shougo/neco-vim)                             | Provides completions for Vim commands                                                                            |
 | Zsh        | [deoplete-zsh](https://github.com/zchee/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
 
