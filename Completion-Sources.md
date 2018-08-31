@@ -51,3 +51,4 @@ for complete list of sources
 | [tmux-complete](https://github.com/wellle/tmux-complete.vim) | Completion of words in adjacent tmux panes |
 | [webcomplete](https://github.com/thalesmello/webcomplete.vim) | Completion of words from the currently open web page in your browser |
 | [deoplete-biblatex](https://github.com/lionawurscht/deoplete-biblatex) | Completion of ids from biblatex files |
+| [deoplete-mu](https://github.com/Nelyah/deoplete-mu) | Completion of email addresses using the [mu](https://github.com/djcb/mu) mail indexer/searcher |
