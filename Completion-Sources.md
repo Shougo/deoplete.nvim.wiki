@@ -27,7 +27,6 @@ for complete list of sources
 | Haskell         | [neco-ghc](https://github.com/eagletmt/neco-ghc)          | A completion plugin for Haskell, using ghc-mod
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                           |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                          |
-| mail       | [deoplete-notmuch](https://github.com//paretje/deoplete-notmuch)                          | Mail address completion using notmuch        |
 | OCaml      | [deoplete-ocaml](https://github.com/copy/deoplete-ocaml)                   | Asynchronous OCaml completion using [Merlin](https://github.com/ocaml/merlin).
 | PHP        | [deoplete-phpactor](https://github.com/kristijanhusak/deoplete-phpactor)                          | Asynchronous PHP completion using [phpactor](https://github.com/phpactor/phpactor).        |
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                   |
@@ -47,6 +46,7 @@ for complete list of sources
 | [deoplete-abook](https://github.com/fszymanski/deoplete-abook) | Completion of email addresses in Mutt using abook contacts stored in a plain text database |
 | [deoplete-emoji](https://github.com/fszymanski/deoplete-emoji) | Completion of emoji codes |
 | [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)       | Issue and title completions in commit messages |
+| mail       | [deoplete-notmuch](https://github.com//paretje/deoplete-notmuch)                          | Mail address completion using notmuch        |
 | [deoplete-khard](https://github.com/nicoe/deoplete-khard) | Completion of email addresses from carddav using [khard](https://github.com/scheibler/khard) |
 | [deoplete-minisnip](https://github.com/joereynolds/deoplete-minisnip) | Completion for snippets made with vim-minisnip |
 | [tmux-complete](https://github.com/wellle/tmux-complete.vim) | Completion of words in adjacent tmux panes |
