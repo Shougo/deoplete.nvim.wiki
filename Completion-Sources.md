@@ -36,7 +36,7 @@ for complete list of sources
 | Rust       | [vim-racer](https://github.com/racer-rust/vim-racer)                       | Rust completion and navigation via Racer.                                                                 |
 | Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                 |
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
-| Typescript | [deoplete-typescript](https://github.com/mhartington/deoplete-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
+| Typescript | [nvim-typescript](https://github.com/mhartington/nvim-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
 | VimL       | [neco-vim](https://github.com/Shougo/neco-vim)                             | Provides completions for Vim commands                                                                            |
 | Zsh        | [deoplete-zsh](https://github.com/zchee/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
 
