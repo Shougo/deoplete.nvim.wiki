@@ -1,5 +1,4 @@
 # Sources
-
 `deoplete.nvim` will display completions for existing plugins that provide
 completions via `omnifunc`.  The plugins listed below are specifically made for
 `deoplete.nvim`.
@@ -23,7 +22,7 @@ for complete list of sources
 | Elm        | [deoplete-elm](https://github.com/pbogut/deoplete-elm)                     |                                                                                                                  |
 | F#         | [deoplete-fsharp](https://github.com/callmekohei/deoplete-fsharp)          | Provides Intellisense completions for FSharp (engin: [deopletefs](https://github.com/callmekohei/deopletefs) ) , fast speed                                                                    |
 | F#         | [deoplete-fsharp2](https://github.com/callmekohei/deoplete-fsharp2)          | Provides Intellisense completions for FSharp (engin: [FsAutoComplete](https://github.com/fsharp/FsAutoComplete) ) , middle speed                                                                     |
-| Go         | [deoplete-go](https://github.com/zchee/deoplete-go)                        | Asynchronous Go completion for Neovim.                                                                                   |
+| Go         | [deoplete-go](https://github.com/deoplete-plugins/deoplete-go)                        | Asynchronous Go completion for Neovim.                                                                                   |
 | Haskell         | [neco-ghc](https://github.com/eagletmt/neco-ghc)                      | A completion plugin for Haskell, using ghc-mod
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                              |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                             |
@@ -32,7 +31,7 @@ for complete list of sources
 | PHP        | [deoplete-phpactor](https://github.com/kristijanhusak/deoplete-phpactor)   | Asynchronous PHP completion using [phpactor](https://github.com/phpactor/phpactor).                                   |
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                        |
 | PHP        | [phpcd.vim](https://github.com/php-vim/phpcd.vim)                          | phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.            |
-| Python     | [deoplete-jedi](https://github.com/zchee/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
+| Python     | [deoplete-jedi](https://github.com/deoplete-plugins/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
 | Ruby       | [Bignyanco](https://github.com/takkii/Bignyanco)                           | Ruby completion use ruby-dictionary3 (Inside)
 | Ruby       | [totolot](https://github.com/takkii/totolot)                               | Ruby completion use ruby-dictionary3 (Outside)
 | Rust       | [vim-racer](https://github.com/racer-rust/vim-racer)                       | Rust completion and navigation via Racer.                                                                 |
@@ -40,7 +39,7 @@ for complete list of sources
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
 | Typescript | [nvim-typescript](https://github.com/mhartington/nvim-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
 | VimL       | [neco-vim](https://github.com/Shougo/neco-vim)                             | Provides completions for Vim commands                                                                            |
-| Zsh        | [deoplete-zsh](https://github.com/zchee/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
+| Zsh        | [deoplete-zsh](https://github.com/deoplete-plugins/deoplete-zsh)                      | Provides completions for zsh                                                                                     |
 
 # Misc
 
