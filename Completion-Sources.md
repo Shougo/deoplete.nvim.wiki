@@ -38,7 +38,8 @@ for complete list of sources
 | Ruby       | [totolot](https://github.com/takkii/totolot)          | Ruby method completion use ruby-dictionary3 (out).                                                                   |
 | Ruby       | [Jet-black-wing](https://github.com/takkii/Jet-black-wings)          | Ruby method completion use ruby.  
 | Rust       | [vim-racer](https://github.com/racer-rust/vim-racer)                       | Rust completion and navigation via Racer.                                                                 |
-| Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.                                                                   |
+| Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer. 
+| Scala       | [MinTab](https://github.com/takkii/MinTab)          | Scala method completion use dictionary.                                                                   |
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
 | SQL Server | [deoplete-mssql](https://github.com/jjohnson338/deoplete-mssql)             | Provides auto-complete support for Microsoft SQL Server                                                                  |
 | Typescript | [nvim-typescript](https://github.com/mhartington/nvim-typescript)  | This is the deoplete source for typescript via tsserver                                                          |                            |
