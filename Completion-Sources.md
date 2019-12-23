@@ -7,7 +7,7 @@ If you are a source author, please update this list with a link to your repo
 and short description of your plugin.
 
 See also [vim helpfile](https://github.com/Shougo/deoplete.nvim/search?l=Text&q=%22EXTERNAL+SOURCES%22&type=&utf8=%E2%9C%93)
-for complete list of sources 
+for complete list of sources
 
 # Languages
 
@@ -16,7 +16,7 @@ for complete list of sources
 | Many       | [neco-syntax](https://github.com/Shougo/neco-syntax)                       | Provides completions using keywords from the language's syntax highlight file (e.g. 'article' will be completed in html https://github.com/vim/vim/blob/master/runtime/syntax/html.vim)                                                           |
 | Many       | [deoplete-tabnine](https://github.com/tbodt/deoplete-tabnine)              | Integration with [TabNine](https://tabnine.com/) - a machine learning-based all-language autocompleter |
 |            | [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim) | Integration with various language servers.                                                                       |
-|            | [deoplete-vim-lsp](https://github.com/lighttiger2505/deoplete-vim-lsp) |deoplete source for [vim-lsp](https://github.com/prabirshrestha/vim-lsp)                                                                       | 
+|            | [deoplete-vim-lsp](https://github.com/lighttiger2505/deoplete-vim-lsp) |deoplete source for [vim-lsp](https://github.com/prabirshrestha/vim-lsp)                                                                       |
 | Clang      | [deoplete-clangx](https://github.com/Shougo/deoplete-clangx)                  | Asynchronous C/C++/Objective-C/Objective-C++ completion for Neovim.                                              |
 | Clojure    | [async-clj-omni](https://github.com/SevereOverfl0w/async-clj-omni)         | Provides async clojure completion through [nrepl-python-client](https://github.com/cemerick/nrepl-python-client) |
 | D          | [deoplete-d](https://github.com/landaire/deoplete-d)                       | Adds auto-complete support for the `D` programming language to Vim                                                       |
@@ -36,9 +36,9 @@ for complete list of sources
 | Python     | [deoplete-jedi](https://github.com/deoplete-plugins/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
 | Ruby       | [Bignyanco](https://github.com/takkii/Bignyanco)          | Ruby method completion use ruby-dictionary3 (in).                                                                   |
 | Ruby       | [totolot](https://github.com/takkii/totolot)          | Ruby method completion use ruby-dictionary3 (out).                                                                   |
-| Ruby       | [Jet-black-wing](https://github.com/takkii/Jet-black-wings)          | Ruby method completion use ruby.  
+| Ruby       | [Jet-black-wing](https://github.com/takkii/Jet-black-wings)          | Ruby method completion use ruby.
 | Rust       | [vim-racer](https://github.com/racer-rust/vim-racer)                       | Rust completion and navigation via Racer.                                                                 |
-| Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer. 
+| Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.
 | Scala       | [MinTab](https://github.com/takkii/MinTab)          | Scala method completion use dictionary.                                                                   |
 | Swift      | [deoplete-swift](https://github.com/landaire/deoplete-swift)               | Adds auto-complete support for the Swift programming language to Vim                                             |
 | SQL Server | [deoplete-mssql](https://github.com/jjohnson338/deoplete-mssql)             | Provides auto-complete support for Microsoft SQL Server                                                                  |
@@ -62,3 +62,5 @@ for complete list of sources
 | [deoplete-mu](https://github.com/Nelyah/deoplete-mu) | Completion of email addresses using the [mu](https://github.com/djcb/mu) mail indexer/searcher |
 | [deoplete-goobook](https://github.com/kloki/deoplete-goobook) | Completion of email addresses and names from your google contacts using [goobook](https://gitlab.com/goobook/goobook) |
 | [deoplete-wp-hooks](https://github.com/Mte90/deoplete-wp-hooks) | Completion of WordPress hooks and auto detection of actions and filters |
+| [deoplete-greek](https://github.com/Inazuma110/deoplete-greek) | Completion of Greek latters |
+
