@@ -28,7 +28,6 @@ for complete list of sources
 | Haskell         | [neco-ghc](https://github.com/eagletmt/neco-ghc)                      | A completion plugin for Haskell, using ghc-mod
 | Javascript | [autocomplete-flow](https://github.com/wokalski/autocomplete-flow)         | source for javascript via [flow](https://flowtype.org)                                                              |
 | Javascript | [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs)             | Based on tern_for_vim and deoplete-jedi                                                                             |
-| Mathematica | [vim-mma](https://github.com/VoldikSS/vim-mma)                            | Syntax and completion support for [Wolfram Mathematica](https://wolfram.com/language/) |
 | OCaml      | [deoplete-ocaml](https://github.com/copy/deoplete-ocaml)                   | Asynchronous OCaml completion using [Merlin](https://github.com/ocaml/merlin).
 | PHP        | [deoplete-phpactor](https://github.com/kristijanhusak/deoplete-phpactor)   | Asynchronous PHP completion using [phpactor](https://github.com/phpactor/phpactor).                                   |
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                        |
