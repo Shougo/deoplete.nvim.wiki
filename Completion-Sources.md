@@ -64,4 +64,4 @@ for complete list of sources
 | [deoplete-goobook](https://github.com/kloki/deoplete-goobook) | Completion of email addresses and names from your google contacts using [goobook](https://gitlab.com/goobook/goobook) |
 | [deoplete-wp-hooks](https://github.com/Mte90/deoplete-wp-hooks) | Completion of WordPress hooks and auto detection of actions and filters |
 | [deoplete-greek](https://github.com/Inazuma110/deoplete-greek) | Completion of Greek letters |
-
+| [vim-floaterm](https://github.com/voldikss/vim-floaterm) | Completion from within specific builtin terminals |
