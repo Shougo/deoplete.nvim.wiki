@@ -53,6 +53,7 @@ for complete list of sources
 | [deoplete-abook](https://github.com/fszymanski/deoplete-abook) | Completion of email addresses in Mutt using abook contacts stored in a plain text database |
 | [deoplete-emoji](https://github.com/fszymanski/deoplete-emoji) | Completion of emoji codes |
 | [deoplete-github](https://github.com/SevereOverfl0w/deoplete-github)       | Issue and title completions in commit messages |
+| [deoplete-gitlab](https://gitlab.com/alexkalderimis/deoplete-gitlab) | GitLab markdown reference autocomplete, supporting usernames, merge-requests, and labels |
 | [deoplete-notmuch](https://github.com//paretje/deoplete-notmuch)   |    Mail address completion using notmuch        |
 | [deoplete-khard](https://github.com/nicoe/deoplete-khard) | Completion of email addresses from carddav using [khard](https://github.com/scheibler/khard) |
 | [deoplete-minisnip](https://github.com/joereynolds/deoplete-minisnip) | Completion for snippets made with vim-minisnip |
