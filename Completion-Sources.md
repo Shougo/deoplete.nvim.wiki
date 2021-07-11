@@ -33,9 +33,6 @@ for complete list of sources
 | PHP        | [deoplete-padawan](https://github.com/pbogut/deoplete-padawan)             | Asynchronous PHP completion using padawan.php.                                                                        |
 | PHP        | [phpcd.vim](https://github.com/php-vim/phpcd.vim)                          | phpcd.vim is a more smart, lightweight, yet powerful plugin for php. The deoplete support has been added.            |
 | Python     | [deoplete-jedi](https://github.com/deoplete-plugins/deoplete-jedi)                    | Python completion using Jedi.                                                                                    |
-| Ruby       | [Bignyanco](https://github.com/takkii/Bignyanco)          | Ruby method completion use ruby-dictionary3 (in).                                                                   |
-| Ruby       | [totolot](https://github.com/takkii/totolot)          | Ruby method completion use ruby-dictionary3 (out).                                                                   |
-| Ruby       | [go_straight](https://github.com/takkii/go_straight)          | Ruby method completion use ruby.
 | Rust       | [vim-racer](https://github.com/racer-rust/vim-racer)                       | Rust completion and navigation via Racer.                                                                 |
 | Rust       | [deoplete-rust](https://github.com/sebastianmarkow/deoplete-rust)          | Rust completion for Neovim (Deoplete) via Racer.
 | Scala       | [MinTab](https://github.com/takkii/MinTab)          | Scala method completion use dictionary.                                                                   |
