@@ -17,6 +17,7 @@ for complete list of sources
 | Many       | [deoplete-tabnine](https://github.com/tbodt/deoplete-tabnine)              | Integration with [TabNine](https://tabnine.com/) - a machine learning-based all-language autocompleter |
 |            | [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim) | Integration with various language servers.                                                                       |
 |            | [deoplete-vim-lsp](https://github.com/lighttiger2505/deoplete-vim-lsp) |deoplete source for [vim-lsp](https://github.com/prabirshrestha/vim-lsp)                                                                       |
+|            | [deoplete-lsp](https://github.com/deoplete-plugins/deoplete-lsp)       | deoplete source for [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)                                                                        |
 | Clang      | [deoplete-clangx](https://github.com/Shougo/deoplete-clangx)                  | Asynchronous C/C++/Objective-C/Objective-C++ completion for Neovim.                                              |
 | Clojure    | [async-clj-omni](https://github.com/SevereOverfl0w/async-clj-omni)         | Provides async clojure completion through [nrepl-python-client](https://github.com/cemerick/nrepl-python-client) |
 | D          | [deoplete-d](https://github.com/landaire/deoplete-d)                       | Adds auto-complete support for the `D` programming language to Vim                                                       |
